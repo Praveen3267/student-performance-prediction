@@ -1,0 +1,9 @@
+
+.ipynb_checkpoints/
+dataset/
+Untitled.ipynb
+student_grade_model.pkl
+student_grade_preprocessor.pkl
+student_performance_final_experiment.pkl
+__pycache__/
+*.pyc
